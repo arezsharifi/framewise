@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "framewise-page-cache"
+version = "1.0.0"
+description = "A teaching simulator for FIFO and LRU page replacement"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+framewise = "framewise.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
